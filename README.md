@@ -1,0 +1,2 @@
+# agacoolsite
+print("salam dünya")
